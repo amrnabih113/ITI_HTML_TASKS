@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 2</title>
+</head>
+<body>
+
+        <h3>A simple C program:</h3>
+
+        <pre>#include &lt;stdio.h&gt;
+#include &lt;conio.h&gt;
+
+int exp(int base, int power)
+{
+    if(power==0)
+        return 1;
+    else
+    {
+        power--;
+        return base * exp(base, power);
+    }
+}
+
+int main()
+{
+    int x=2 , y=3;
+    clrscr();
+    printf("\n %d ^ %d = %d", x, y, exp(x, y));
+    getch();
+    return 0;
+}
+</pre>
+
+        <p>Using the pre element</p>
+
+    </body>
+</html>
